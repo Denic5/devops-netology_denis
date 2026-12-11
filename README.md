@@ -8,16 +8,16 @@
 
 
 Добавил конфиги репозитория
-![img/1.png](img/1.png) 
+![img/1.png](img/2.png) 
 
 Внесены изменения в файл README
-![img/1.png](img/1.png) 
+![img/1.png](img/3.png) 
 
 Создал папку Терраформ, добавил гитигнор и закомитил
-![img/1.png](img/1.png) 
+![img/1.png](img/4.png) 
 
 Удаление и перемещение файлов, новый комит
-![img/1.png](img/1.png) 
+![img/1.png](img/5.png) 
 
 Гит лог
-![img/1.png](img/1.png) 
+![img/1.png](img/6.png) 
