@@ -1,21 +1,36 @@
-# Задание
-В клонированном репозитории:
+# Домашнее задание «Инструменты Git»
 
-Найдите полный хеш и комментарий коммита, хеш которого начинается на aefea.
+## 1. Коммит на aefea
+- Хеш: aefead2207ef7e2aa5dc81a34aedf0cad4c32545
+- Комментарий: Update CHANGELOG.md
+- Команда: `git show aefea --pretty=format:'%H %s' -q`
 
-Ответьте на вопросы.
+## 2. Тег для 85024d3
+- Тег: v0.12.23
+- Команда: `git show 85024d3 --oneline -q`
 
-Какому тегу соответствует коммит 85024d3?
+## 3. Родители b8d720
+- Количество: 2
+- Хеши: 56cd7859e, 9ea88f22f
+- Команда: `git show --source b8d720 --pretty=short`
 
-Сколько родителей у коммита b8d720? Напишите их хеши.
+## 4. Коммиты между v0.12.23 и v0.12.24
+(список хешей и комментариев)
 
-Перечислите хеши и комментарии всех коммитов, которые были сделаны между тегами v0.12.23 и v0.12.24.
+## 5. Коммит, создавший func providerSource
+- 5e06e39fc — Use registry alias to fetch providers
+- Команда: `git log --oneline -S "func providerSource"`
 
-Найдите коммит, в котором была создана функция func providerSource, её определение в коде выглядит так: func providerSource(...)
-(вместо троеточия перечислены аргументы).
+## 6. Коммиты, менявшие globalPluginDirs
+- 52dbf9483 — keep .terraform.d/plugins for discovery
+- 41ab0aef7 — Add missing OS_ARCH dir to global plugin paths
+- Команда: `git log --oneline -L :globalPluginDirs:plugins.go`
+![img/16.png](img/16.png)
 
-Найдите все коммиты, в которых была изменена функция globalPluginDirs.
+![img/17.png](img/17.png) 
+## 7. Автор synchronizedWriters
+- Martin Atkins
+- Команда: `git log -S "func synchronizedWriters" --pretty=format:'%h %an %s'`
 
-Кто автор функции synchronizedWriters?
-
-В качестве решения ответьте на вопросы и опишите, как были получены эти ответы.
+функция была создана в коммите 5ac311e2a9, автором которого является Martin Atkins. Коммит bdfea50cc8 от James Bardin лишь удалил её как неиспользуемую — это не авторство, а удаление.
+![img/18.png](img/18.png) 
